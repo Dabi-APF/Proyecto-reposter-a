@@ -1,4 +1,4 @@
-# Leche y Miel - Tu Repostería (Starter Fixed)
+# Leche y Miel - Tu Repostería 
 
 Proyecto starter para la entrega del avance 20% - David Andrés Palacio Fernández.
 
